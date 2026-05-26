@@ -1,0 +1,147 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap");
+
+:root {
+  --primary-bg: #f0f0f0;
+  --primary-text: #5A020A;
+  --main-text: #ae9897;
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Google Sans Flex", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.scroll::-webkit-scrollbar {
+    display: none;
+}
+
+.page1 {
+  min-height: 100vh;
+  width: 100%;
+  background-color: var(--primary-bg);  
+}
+
+.page1 .heading #star {
+    height: 7vw;
+    align-self: flex-start;
+}
+
+.page1 .heading {
+    display: flex;
+    align-items: center;
+  justify-content:  space-between;
+  padding: 3vw 2vw;
+
+}
+
+.page1 .heading .text h1 {
+    font-size: 4vw;
+  text-transform: uppercase;
+  font-weight: 400;
+  color: var(--primary-text);
+  line-height: 4vw;
+}
+
+.page1 .heading .leftPara {
+    align-self: flex-start;
+    justify-content: flex-start;
+    text-transform: uppercase;
+    text-align: end;
+    color: var(--primary-text);
+    padding: 0 9.5vw 0 0;
+}
+
+.page1 .heading .text h1 img {
+    height: 3vw;
+    border-radius: 40px;
+    width: 6vw;
+    object-fit: cover;
+}
+
+.page1 .heading .text h1 span {
+    color: var(--main-text);
+}
+
+.page1 .heading .text .innertext {
+    justify-self: end;
+}
+
+.page1 .centerPara {
+    width: fit-content;
+    margin-left: 12.5vw;
+    color: var(--primary-text);
+    margin-top: 20px;
+}
+
+
+.center {
+    height: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 11.5vw 0 5vw;
+}
+
+.center h3 {
+    font-size: 1vw;
+    text-transform: uppercase;
+    font-weight: 400;
+    text-decoration: underline;
+    align-self: flex-end;
+    color: var(--primary-text);
+}
+
+.imgDiv {
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.imgDiv .img {
+    background-color: skyblue;
+    overflow: hidden;
+    height: 18vw;
+    width: 15vw;
+    border-radius: 20px;
+}
+
+
+.imgDiv .img img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.page1 .bottom {
+    margin-top: 5vw;
+}
+
+.bottom h1 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 4vw;
+    font-weight: 400;
+    line-height: 4vw;
+    color: var(--primary-text);
+}
+
+.bottom p {
+    font-size: 1vh;
+    text-align: center;
+    margin-top: 1vw;
+    color: var(--primary-text);
+    padding-bottom: 5vw;
+}
+
+.bottom h1 span {
+    color: var(--main-text);
+}
